@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mundo Panadero | Pan y pastelería artesanal</title>
+  <meta name="description" content="Mundo Panadero: panadería y pastelería artesanal. Pan fresco todos los días, facturas, tortas y mucho más.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo">Mundo Panadero</a>
+      <nav class="nav">
+        <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">☰</button>
+        <ul class="nav__list" id="navList">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="container hero__inner">
+      <h1>Pan recién horneado,<br>todos los días.</h1>
+      <p>Panadería y pastelería artesanal hecha con ingredientes naturales y mucho amor.</p>
+      <a href="#productos" class="btn">Ver productos</a>
+    </div>
+  </section>
+
+  <section id="nosotros" class="section nosotros">
+    <div class="container">
+      <h2>Nosotros</h2>
+      <p>En Mundo Panadero elaboramos nuestros productos de forma artesanal, respetando los tiempos de fermentación
+      y seleccionando los mejores ingredientes. Más de un oficio: una tradición familiar que compartimos todos los días
+      con nuestros vecinos y clientes.</p>
+    </div>
+  </section>
+
+  <section id="productos" class="section productos">
+    <div class="container">
+      <h2>Nuestros productos</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Panes</h3>
+          <p>Pan francés, de campo, integral y de masa madre, horneados frescos cada mañana.</p>
+        </article>
+        <article class="card">
+          <h3>Facturas</h3>
+          <p>Medialunas, vigilantes, sacramentos y toda la variedad clásica de la panadería argentina.</p>
+        </article>
+        <article class="card">
+          <h3>Tortas</h3>
+          <p>Tortas por kilo y personalizadas para cumpleaños y eventos especiales.</p>
+        </article>
+        <article class="card">
+          <h3>Pastelería</h3>
+          <p>Alfajores, budines, tartas dulces y saladas, y mucho más para cada ocasión.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="section contacto">
+    <div class="container">
+      <h2>Contacto</h2>
+      <p>¿Tenés alguna consulta o querés hacer un pedido? Escribinos.</p>
+      <form class="form" id="contactForm">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+        <button type="submit" class="btn">Enviar mensaje</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year"></span> Mundo Panadero. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
