@@ -2,3 +2,7 @@ node_modules/
 .DS_Store
 Thumbs.db
 *.log
+
+# material crudo de video, no se publica (ya extraído en assets/video/frames/)
+*.mp4
+*.zip

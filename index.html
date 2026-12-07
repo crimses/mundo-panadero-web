@@ -3,93 +3,516 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mundo Panadero | Pan y pastelería artesanal</title>
-  <meta name="description" content="Mundo Panadero: panadería y pastelería artesanal. Pan fresco todos los días, facturas, tortas y mucho más.">
-  <link rel="stylesheet" href="css/styles.css">
+  <title>El Mundo del Panadero | Distribuidor mayorista de insumos para panadería y pastelería</title>
+  <meta name="description" content="Distribuidor oficial Calsa desde 1985. Insumos para panadería y pastelería al por mayor y menor: levaduras, margarinas, saborizantes, premezclas, dulce de leche y más.">
+  <meta name="view-transition" content="same-origin">
+  <link rel="preload" as="image" href="/assets/video/frames/0001.webp" fetchpriority="high" media="(min-width: 641px)">
+  <link rel="stylesheet" href="css/styles.css?v=20">
 </head>
 <body>
 
-  <header class="header">
-    <div class="container header__inner">
-      <a href="#inicio" class="logo">Mundo Panadero</a>
-      <nav class="nav">
-        <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">☰</button>
-        <ul class="nav__list" id="navList">
-          <li><a href="#inicio">Inicio</a></li>
-          <li><a href="#nosotros">Nosotros</a></li>
-          <li><a href="#productos">Productos</a></li>
-          <li><a href="#contacto">Contacto</a></li>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header" data-reveal-group>
+    <div class="container site-header__inner">
+      <a href="/" class="logo">
+        <img class="logo__img" src="/assets/logo/logo.png" alt="El Mundo del Panadero" width="67" height="48">
+        <span class="logo__text" style="display:none;">Mundo <strong>del Panadero</strong></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <ul class="main-nav__list">
+          <li><a class="main-nav__link" href="/" aria-current="page">Inicio</a></li>
+          <li><a class="main-nav__link" href="#nosotros">Nosotros</a></li>
+          <li><a class="main-nav__link" href="productos.html">Productos</a></li>
+          <li><a class="main-nav__link" href="#recetas">Recetas</a></li>
+          <li><a class="main-nav__link" href="contacto.html">Contacto</a></li>
         </ul>
       </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--outline btn--sm" href="https://wa.me/[WHATSAPP]" target="_blank" rel="noopener">Solicitar lista de precios</a>
+        <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+          <span></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <section id="inicio" class="hero">
-    <div class="container hero__inner">
-      <h1>Pan recién horneado,<br>todos los días.</h1>
-      <p>Panadería y pastelería artesanal hecha con ingredientes naturales y mucho amor.</p>
-      <a href="#productos" class="btn">Ver productos</a>
-    </div>
-  </section>
+  <main id="main">
 
-  <section id="nosotros" class="section nosotros">
-    <div class="container">
-      <h2>Nosotros</h2>
-      <p>En Mundo Panadero elaboramos nuestros productos de forma artesanal, respetando los tiempos de fermentación
-      y seleccionando los mejores ingredientes. Más de un oficio: una tradición familiar que compartimos todos los días
-      con nuestros vecinos y clientes.</p>
-    </div>
-  </section>
+    <!-- 0. INTRO: banner de fotogramas con scroll-scrub -->
+    <section class="intro" data-intro data-intro-frames="97" data-intro-frame-base="/assets/video/frames/">
+      <div class="intro__pin">
+        <canvas class="intro__canvas" data-intro-canvas aria-hidden="true"></canvas>
+        <div class="intro__wave" aria-hidden="true">
+          <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,95 C300,10 1140,10 1440,95 L1440,120 L0,120 Z"></path>
+          </svg>
+        </div>
+        <div class="intro__content">
+          <p class="eyebrow intro__eyebrow">Distribuidor oficial Calsa desde 1985</p>
+          <p class="intro__tagline">El sabor empieza en el ingrediente.</p>
+          <p class="intro__hint" data-intro-hint>
+            <span>Desliza para descubrir</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </p>
+        </div>
+      </div>
+    </section>
 
-  <section id="productos" class="section productos">
-    <div class="container">
-      <h2>Nuestros productos</h2>
-      <div class="cards">
-        <article class="card">
-          <h3>Panes</h3>
-          <p>Pan francés, de campo, integral y de masa madre, horneados frescos cada mañana.</p>
-        </article>
-        <article class="card">
-          <h3>Facturas</h3>
-          <p>Medialunas, vigilantes, sacramentos y toda la variedad clásica de la panadería argentina.</p>
-        </article>
-        <article class="card">
-          <h3>Tortas</h3>
-          <p>Tortas por kilo y personalizadas para cumpleaños y eventos especiales.</p>
-        </article>
-        <article class="card">
-          <h3>Pastelería</h3>
-          <p>Alfajores, budines, tartas dulces y saladas, y mucho más para cada ocasión.</p>
-        </article>
+    <!-- 1. HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow hero__eyebrow">Distribuidor oficial Calsa desde 1985</p>
+          <h1 class="hero__title">
+            <span class="line"><span>Todo lo que tu</span></span>
+            <span class="line"><span>panadería necesita,</span></span>
+            <span class="line"><span>en un solo lugar.</span></span>
+          </h1>
+          <p class="hero__subtitle">Insumos para panadería y pastelería al por mayor y menor. Levaduras, margarinas, saborizantes, premezclas y mucho más, con el respaldo de más de 40 años de trayectoria.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="productos.html">Ver catálogo</a>
+            <a class="btn btn--on-dark" href="https://wa.me/[WHATSAPP]" target="_blank" rel="noopener">Solicitar lista de precios</a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <img src="assets/img/ambiente/camion-calsa.webp" alt="Camión de reparto de El Mundo del Panadero, distribuidor oficial Calsa" width="1024" height="1024" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span class="marquee__item">Distribuidor oficial Calsa</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Desde 1985</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Venta por mayor y menor</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Cobertura zona oeste, norte e interior</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Distribuidor oficial Calsa</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Desde 1985</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Venta por mayor y menor</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Cobertura zona oeste, norte e interior</span>
+        <span class="marquee__dot"></span>
       </div>
     </div>
-  </section>
 
-  <section id="contacto" class="section contacto">
-    <div class="container">
-      <h2>Contacto</h2>
-      <p>¿Tenés alguna consulta o querés hacer un pedido? Escribinos.</p>
-      <form class="form" id="contactForm">
-        <label for="nombre">Nombre</label>
-        <input type="text" id="nombre" name="nombre" required>
+    <!-- 3. NOSOTROS -->
+    <section class="section" id="nosotros">
+      <div class="container">
+        <div class="nosotros-intro" data-reveal>
+          <p class="eyebrow">Nuestra historia</p>
+          <h2>Más de 40 años abasteciendo panaderías</h2>
+          <p>El Mundo del Panadero nació en 1985 como un comercio dedicado a los insumos de panadería. Desde el año 2000 somos distribuidores oficiales de Calsa, acompañando el crecimiento de cientos de panaderías y pastelerías con productos de calidad y atención directa.</p>
+        </div>
 
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" required>
+        <div class="timeline" data-reveal-group>
+          <div class="timeline__item" data-reveal>
+            <span class="timeline__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 20" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2,10 C2,4 10,2 20,2 C30,2 38,4 38,10 C38,16 30,18 20,18 C10,18 2,16 2,10 Z" fill="currentColor"/>
+                <path d="M13,5 L17,9 M19,4 L23,8 M25,5 L29,9" stroke="var(--color-bg)" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+              </svg>
+            </span>
+            <p class="timeline__year">1985</p>
+            <h3>Fundación</h3>
+            <p>El Mundo del Panadero abre sus puertas como comercio de insumos para panadería y pastelería.</p>
+          </div>
+          <div class="timeline__item" data-reveal>
+            <span class="timeline__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 20" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2,10 C2,4 10,2 20,2 C30,2 38,4 38,10 C38,16 30,18 20,18 C10,18 2,16 2,10 Z" fill="currentColor"/>
+                <path d="M13,5 L17,9 M19,4 L23,8 M25,5 L29,9" stroke="var(--color-bg)" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+              </svg>
+            </span>
+            <p class="timeline__year">1995</p>
+            <h3>Primera expansión</h3>
+            <p>Ampliación del depósito y de la variedad de productos ofrecidos a panaderías de la zona.</p>
+          </div>
+          <div class="timeline__item" data-reveal>
+            <span class="timeline__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 20" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2,10 C2,4 10,2 20,2 C30,2 38,4 38,10 C38,16 30,18 20,18 C10,18 2,16 2,10 Z" fill="currentColor"/>
+                <path d="M13,5 L17,9 M19,4 L23,8 M25,5 L29,9" stroke="var(--color-bg)" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+              </svg>
+            </span>
+            <p class="timeline__year">2000</p>
+            <h3>Distribución oficial Calsa</h3>
+            <p>Nos convertimos en distribuidores oficiales de Calsa, sumando una de las marcas más reconocidas del sector a nuestro catálogo.</p>
+          </div>
+          <div class="timeline__item" data-reveal>
+            <span class="timeline__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 20" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2,10 C2,4 10,2 20,2 C30,2 38,4 38,10 C38,16 30,18 20,18 C10,18 2,16 2,10 Z" fill="currentColor"/>
+                <path d="M13,5 L17,9 M19,4 L23,8 M25,5 L29,9" stroke="var(--color-bg)" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+              </svg>
+            </span>
+            <p class="timeline__year">2006</p>
+            <h3>Catálogo más amplio</h3>
+            <p>Incorporación de nuevas líneas de producto para ofrecer una propuesta más completa a clientes mayoristas y minoristas.</p>
+          </div>
+          <div class="timeline__item" data-reveal>
+            <span class="timeline__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 20" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2,10 C2,4 10,2 20,2 C30,2 38,4 38,10 C38,16 30,18 20,18 C10,18 2,16 2,10 Z" fill="currentColor"/>
+                <path d="M13,5 L17,9 M19,4 L23,8 M25,5 L29,9" stroke="var(--color-bg)" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+              </svg>
+            </span>
+            <p class="timeline__year">2011</p>
+            <h3>Más cerca de los panaderos</h3>
+            <p>Consolidación de la atención a panaderías y pastelerías de la zona oeste, norte e interior.</p>
+          </div>
+          <div class="timeline__item" data-reveal>
+            <span class="timeline__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 20" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2,10 C2,4 10,2 20,2 C30,2 38,4 38,10 C38,16 30,18 20,18 C10,18 2,16 2,10 Z" fill="currentColor"/>
+                <path d="M13,5 L17,9 M19,4 L23,8 M25,5 L29,9" stroke="var(--color-bg)" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+              </svg>
+            </span>
+            <p class="timeline__year">Próximamente</p>
+            <h3>Sucursal Loma Hermosa</h3>
+            <p>Estamos preparando una nueva sucursal en Loma Hermosa para seguir cerca de los panaderos de la zona.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <label for="mensaje">Mensaje</label>
-        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+    <section class="section section--alt section--bordered section--shadow-top">
+      <div class="container split" data-reveal-group>
+        <div data-reveal>
+          <img class="media-photo media-photo--wide" src="assets/img/ambiente/equipo.webp" alt="Mostrador de panadería con panes, facturas y medialunas" loading="lazy">
+        </div>
+        <div class="mision-objetivo" data-reveal>
+          <p class="eyebrow">Nuestro compromiso</p>
+          <h2>Misión y objetivo</h2>
+          <h3>Misión</h3>
+          <p>Abastecer a panaderías, pastelerías y rotiserías con insumos de calidad y marcas reconocidas como Calsa, ofreciendo precios diferenciales por volumen y asesoramiento directo sobre cada línea de producto.</p>
+          <h3>Objetivo</h3>
+          <p>Seguir creciendo junto a nuestros clientes, ampliando nuestra presencia en la zona oeste, norte e interior y manteniendo la atención personalizada que nos distingue desde 1985.</p>
+        </div>
+      </div>
+    </section>
 
-        <button type="submit" class="btn">Enviar mensaje</button>
-      </form>
+    <!-- 4. CATEGORÍAS -->
+    <section class="section section--shadow-top" id="categorias">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Catálogo</p>
+          <h2>Encontrá tu línea de productos</h2>
+        </div>
+      </div>
+      <div class="category-marquee">
+        <div class="category-marquee__track">
+          <a class="category-card" href="productos.html#levaduras-mejoradores">
+            <img class="media-photo category-card__media" src="assets/img/ambiente/levaduras-mejoradores.webp" alt="Levadura fresca Calsa" loading="lazy">
+            <div class="category-card__body">
+              <span class="category-card__index">01</span>
+              <h3 class="category-card__title">Levaduras y mejoradores</h3>
+            </div>
+          </a>
+          <a class="category-card" href="productos.html#margarinas-grasas">
+            <img class="media-photo category-card__media" src="assets/img/ambiente/margarinas-grasas.webp" alt="Margarina Milhojas para repostería y hojaldre" loading="lazy">
+            <div class="category-card__body">
+              <span class="category-card__index">02</span>
+              <h3 class="category-card__title">Margarinas y grasas</h3>
+            </div>
+          </a>
+          <a class="category-card" href="productos.html#saborizantes-colorantes">
+            <img class="media-photo category-card__media" src="assets/img/ambiente/saborizantes-colorantes.webp" alt="Colorante caramelo concentrado GelBrix" loading="lazy">
+            <div class="category-card__body">
+              <span class="category-card__index">03</span>
+              <h3 class="category-card__title">Saborizantes y colorantes</h3>
+            </div>
+          </a>
+          <a class="category-card" href="productos.html#rellenos-coberturas-premezclas">
+            <img class="media-photo category-card__media" src="assets/img/ambiente/rellenos-coberturas-premezclas.webp" alt="Premezcla para bizcochuelo de chocolate Línea de Plata" loading="lazy">
+            <div class="category-card__body">
+              <span class="category-card__index">04</span>
+              <h3 class="category-card__title">Rellenos, coberturas y premezclas</h3>
+            </div>
+          </a>
+          <a class="category-card" href="productos.html#azucares-feculas">
+            <img class="media-photo category-card__media" src="assets/img/ambiente/azucares-feculas.webp" alt="Almidón de maíz Circe" loading="lazy">
+            <div class="category-card__body">
+              <span class="category-card__index">05</span>
+              <h3 class="category-card__title">Azúcares y féculas</h3>
+            </div>
+          </a>
+          <a class="category-card" href="productos.html#dulce-de-leche-mermeladas">
+            <img class="media-photo category-card__media" src="assets/img/ambiente/dulce-de-leche-mermeladas.webp" alt="Dulce de leche repostero Vacalin" loading="lazy">
+            <div class="category-card__body">
+              <span class="category-card__index">06</span>
+              <h3 class="category-card__title">Dulce de leche y mermeladas</h3>
+            </div>
+          </a>
+          <a class="category-card" href="productos.html#frutos-secos-varios">
+            <img class="media-photo category-card__media" src="assets/img/ambiente/frutos-secos-varios.webp" alt="Mix de frutos secos y frutas desecadas" loading="lazy">
+            <div class="category-card__body">
+              <span class="category-card__index">07</span>
+              <h3 class="category-card__title">Frutos secos y varios</h3>
+            </div>
+          </a>
+          <a class="category-card" href="productos.html#levaduras-mejoradores" aria-hidden="true" tabindex="-1">
+            <img class="media-photo category-card__media" src="assets/img/ambiente/levaduras-mejoradores.webp" alt="" loading="lazy">
+            <div class="category-card__body">
+              <span class="category-card__index">01</span>
+              <h3 class="category-card__title">Levaduras y mejoradores</h3>
+            </div>
+          </a>
+          <a class="category-card" href="productos.html#margarinas-grasas" aria-hidden="true" tabindex="-1">
+            <img class="media-photo category-card__media" src="assets/img/ambiente/margarinas-grasas.webp" alt="" loading="lazy">
+            <div class="category-card__body">
+              <span class="category-card__index">02</span>
+              <h3 class="category-card__title">Margarinas y grasas</h3>
+            </div>
+          </a>
+          <a class="category-card" href="productos.html#saborizantes-colorantes" aria-hidden="true" tabindex="-1">
+            <img class="media-photo category-card__media" src="assets/img/ambiente/saborizantes-colorantes.webp" alt="" loading="lazy">
+            <div class="category-card__body">
+              <span class="category-card__index">03</span>
+              <h3 class="category-card__title">Saborizantes y colorantes</h3>
+            </div>
+          </a>
+          <a class="category-card" href="productos.html#rellenos-coberturas-premezclas" aria-hidden="true" tabindex="-1">
+            <img class="media-photo category-card__media" src="assets/img/ambiente/rellenos-coberturas-premezclas.webp" alt="" loading="lazy">
+            <div class="category-card__body">
+              <span class="category-card__index">04</span>
+              <h3 class="category-card__title">Rellenos, coberturas y premezclas</h3>
+            </div>
+          </a>
+          <a class="category-card" href="productos.html#azucares-feculas" aria-hidden="true" tabindex="-1">
+            <img class="media-photo category-card__media" src="assets/img/ambiente/azucares-feculas.webp" alt="" loading="lazy">
+            <div class="category-card__body">
+              <span class="category-card__index">05</span>
+              <h3 class="category-card__title">Azúcares y féculas</h3>
+            </div>
+          </a>
+          <a class="category-card" href="productos.html#dulce-de-leche-mermeladas" aria-hidden="true" tabindex="-1">
+            <img class="media-photo category-card__media" src="assets/img/ambiente/dulce-de-leche-mermeladas.webp" alt="" loading="lazy">
+            <div class="category-card__body">
+              <span class="category-card__index">06</span>
+              <h3 class="category-card__title">Dulce de leche y mermeladas</h3>
+            </div>
+          </a>
+          <a class="category-card" href="productos.html#frutos-secos-varios" aria-hidden="true" tabindex="-1">
+            <img class="media-photo category-card__media" src="assets/img/ambiente/frutos-secos-varios.webp" alt="" loading="lazy">
+            <div class="category-card__body">
+              <span class="category-card__index">07</span>
+              <h3 class="category-card__title">Frutos secos y varios</h3>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. RECETAS -->
+    <section class="section section--dark section--border-bottom-light" id="recetas">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow eyebrow--italic">Recetario</p>
+          <h2>Ideas para tu producción diaria</h2>
+        </div>
+
+        <div class="recipe-grid" data-reveal-group>
+          <button class="recipe-card" type="button" data-recipe-open="pan-doble-salvado" data-reveal>
+            <img class="media-photo recipe-card__media" src="assets/img/recetas/pan-doble-salvado.webp" alt="Pan doble salvado recién horneado" loading="lazy">
+            <div class="recipe-card__body">
+              <p class="recipe-card__eyebrow">Receta</p>
+              <h3 class="recipe-card__title">Pan Doble Salvado</h3>
+            </div>
+          </button>
+          <button class="recipe-card" type="button" data-recipe-open="panes-saborizados" data-reveal>
+            <img class="media-photo recipe-card__media" src="assets/img/recetas/panes-saborizados.webp" alt="Panes saborizados rellenos de jamón y queso" loading="lazy">
+            <div class="recipe-card__body">
+              <p class="recipe-card__eyebrow">Receta</p>
+              <h3 class="recipe-card__title">Panes Saborizados</h3>
+            </div>
+          </button>
+          <button class="recipe-card" type="button" data-recipe-open="pan-de-queso" data-reveal>
+            <img class="media-photo recipe-card__media" src="assets/img/recetas/pan-de-queso.webp" alt="Pan de queso recién horneado" loading="lazy">
+            <div class="recipe-card__body">
+              <p class="recipe-card__eyebrow">Receta</p>
+              <h3 class="recipe-card__title">Pan de Queso</h3>
+            </div>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 8. MARQUEE DE MARCAS -->
+    <div class="marquee marquee--logos">
+      <p class="marquee__caption">Trabajamos con las mejores marcas</p>
+      <div class="marquee__track">
+        <span class="marquee__logo-card"><img src="assets/img/marcas/carletti.png" alt="Carletti" loading="lazy"></span>
+        <span class="marquee__logo-card"><img src="assets/img/marcas/vacalin.png" alt="Vacalin" loading="lazy"></span>
+        <span class="marquee__logo-card"><img src="assets/img/marcas/ledevit.png" alt="Ledevit" loading="lazy"></span>
+        <span class="marquee__logo-card"><img src="assets/img/marcas/argenfrut.png" alt="Argenfrut" loading="lazy"></span>
+        <span class="marquee__logo-card"><img src="assets/img/marcas/taxonera.png" alt="Taxonera" loading="lazy"></span>
+        <span class="marquee__logo-card"><img src="assets/img/marcas/hellmanns.png" alt="Hellmann's" loading="lazy"></span>
+        <span class="marquee__logo-card"><img src="assets/img/marcas/orieta.png" alt="Orieta" loading="lazy"></span>
+        <span class="marquee__logo-card"><img src="assets/img/marcas/fleiscream.png" alt="Fleiscream" loading="lazy"></span>
+        <span class="marquee__logo-card"><img src="assets/img/marcas/calsa.png" alt="Calsa" loading="lazy"></span>
+        <span class="marquee__logo-card" aria-hidden="true"><img src="assets/img/marcas/carletti.png" alt="" loading="lazy"></span>
+        <span class="marquee__logo-card" aria-hidden="true"><img src="assets/img/marcas/vacalin.png" alt="" loading="lazy"></span>
+        <span class="marquee__logo-card" aria-hidden="true"><img src="assets/img/marcas/ledevit.png" alt="" loading="lazy"></span>
+        <span class="marquee__logo-card" aria-hidden="true"><img src="assets/img/marcas/argenfrut.png" alt="" loading="lazy"></span>
+        <span class="marquee__logo-card" aria-hidden="true"><img src="assets/img/marcas/taxonera.png" alt="" loading="lazy"></span>
+        <span class="marquee__logo-card" aria-hidden="true"><img src="assets/img/marcas/hellmanns.png" alt="" loading="lazy"></span>
+        <span class="marquee__logo-card" aria-hidden="true"><img src="assets/img/marcas/orieta.png" alt="" loading="lazy"></span>
+        <span class="marquee__logo-card" aria-hidden="true"><img src="assets/img/marcas/fleiscream.png" alt="" loading="lazy"></span>
+        <span class="marquee__logo-card" aria-hidden="true"><img src="assets/img/marcas/calsa.png" alt="" loading="lazy"></span>
+      </div>
     </div>
-  </section>
 
-  <footer class="footer">
-    <div class="container footer__inner">
-      <p>&copy; <span id="year"></span> Mundo Panadero. Todos los derechos reservados.</p>
+    <!-- 9. CONTACTO -->
+    <section class="section section--alt" id="contacto">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <p class="eyebrow">Contacto</p>
+          <h2>Hacé tu pedido o consultanos</h2>
+          <p>Escribinos por WhatsApp o comunicate por cualquiera de estos medios.</p>
+        </div>
+
+        <div class="contact-layout" data-reveal>
+          <div class="contact-info contact-info--grid">
+            <div class="contact-info__card">
+              <p class="contact-info__label">Teléfono</p>
+              <p class="contact-info__value"><a href="tel:+541147692435">4769-2435</a></p>
+            </div>
+            <div class="contact-info__card">
+              <p class="contact-info__label">Email</p>
+              <p class="contact-info__value"><a href="mailto:info@elmundodelpanadero.com.ar">info@elmundodelpanadero.com.ar</a></p>
+            </div>
+            <div class="contact-info__card">
+              <p class="contact-info__label">WhatsApp</p>
+              <p class="contact-info__value"><a href="https://wa.me/[WHATSAPP]" target="_blank" rel="noopener">[WHATSAPP]</a></p>
+            </div>
+            <div class="contact-info__card">
+              <p class="contact-info__label">Dirección</p>
+              <p class="contact-info__value">[DIRECCIÓN]</p>
+            </div>
+            <div class="contact-info__card">
+              <p class="contact-info__label">Horarios</p>
+              <p class="contact-info__value">[HORARIOS]</p>
+            </div>
+          </div>
+
+          <div class="contact-map">
+            <p class="eyebrow">Cómo llegar</p>
+            <!-- Ubicación de muestra para previsualizar el mapa; reemplazar por la dirección real -->
+            <div class="map-placeholder">
+              <iframe src="https://www.google.com/maps?q=Loma+Hermosa,+Buenos+Aires,+Argentina&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación de muestra en el mapa"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Lightbox de recetas -->
+  <dialog class="lightbox" data-lightbox>
+    <button class="lightbox__close" type="button" data-lightbox-close aria-label="Cerrar">&times;</button>
+    <div class="lightbox__body">
+      <h3 data-lightbox-title></h3>
+      <p data-lightbox-bajada></p>
+      <p><strong>Rendimiento:</strong> <span data-lightbox-rendimiento></span></p>
+      <p class="lightbox__section-title">Ingredientes</p>
+      <ul data-lightbox-ingredientes></ul>
+      <p class="lightbox__section-title">Preparación</p>
+      <ol data-lightbox-pasos></ol>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="/" class="logo">
+          <img class="logo__img" src="/assets/logo/logo.png" alt="El Mundo del Panadero" width="59" height="42">
+          <span class="logo__text" style="display:none;">Mundo <strong>del Panadero</strong></span>
+        </a>
+        <p class="footer__tagline">Distribuidor oficial Calsa desde 1985. Insumos para panadería y pastelería al por mayor y menor.</p>
+      </div>
+
+      <div>
+        <p class="footer__heading">Navegación</p>
+        <ul class="footer__list">
+          <li><a href="/">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="#recetas">Recetas</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__heading">Categorías</p>
+        <ul class="footer__list">
+          <li><a href="productos.html#levaduras-mejoradores">Levaduras y mejoradores</a></li>
+          <li><a href="productos.html#margarinas-grasas">Margarinas y grasas</a></li>
+          <li><a href="productos.html#saborizantes-colorantes">Saborizantes y colorantes</a></li>
+          <li><a href="productos.html#rellenos-coberturas-premezclas">Rellenos y premezclas</a></li>
+          <li><a href="productos.html#azucares-feculas">Azúcares y féculas</a></li>
+          <li><a href="productos.html#dulce-de-leche-mermeladas">Dulce de leche y mermeladas</a></li>
+          <li><a href="productos.html#frutos-secos-varios">Frutos secos y varios</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__heading">Contacto</p>
+        <ul class="footer__list">
+          <li><a href="tel:+541147692435">4769-2435</a></li>
+          <li><a href="mailto:info@elmundodelpanadero.com.ar">info@elmundodelpanadero.com.ar</a></li>
+          <li>[DIRECCIÓN]</li>
+          <li><a href="https://instagram.com/[INSTAGRAM]" target="_blank" rel="noopener">[INSTAGRAM]</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; <span data-year></span> El Mundo del Panadero. Todos los derechos reservados.</p>
+      <p>Los campos entre corchetes son datos a completar por el cliente.</p>
     </div>
   </footer>
 
-  <script src="js/script.js"></script>
+  <a class="whatsapp-float" href="https://wa.me/[WHATSAPP]" target="_blank" rel="noopener" aria-label="Solicitar lista de precios por WhatsApp">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+      <path d="M17.6 6.3A8.8 8.8 0 0 0 3.2 16.9L2 21l4.2-1.1a8.8 8.8 0 0 0 12.6-11a8.7 8.7 0 0 0-1.2-2.6ZM12 19.3a7.3 7.3 0 0 1-3.7-1l-.3-.2-2.8.7.7-2.7-.2-.3a7.3 7.3 0 1 1 6.3 3.5Zm4-5.5c-.2-.1-1.3-.6-1.5-.7s-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6 6 0 0 1-2.8-2.5c-.1-.2-.1-.4.1-.5l.4-.5c.1-.2.2-.3.1-.5l-.7-1.6c-.1-.3-.3-.3-.5-.3h-.4c-.2 0-.4.1-.6.3a2.2 2.2 0 0 0-.6 1.6c0 .9.4 1.8 1.5 3.1c1.5 1.8 2.6 2.4 4.1 2.9c.4.1.8.2 1.1.1c.4-.1 1.3-.6 1.5-1.1c.2-.5.2-1 .1-1.1Z"/>
+    </svg>
+    <span class="whatsapp-float__label">Solicitar lista de precios</span>
+  </a>
+
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/products-data.js" defer></script>
+  <script src="js/recetas-data.js" defer></script>
+  <script src="js/main.js?v=8" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "El Mundo del Panadero",
+    "telephone": "+54-11-4769-2435",
+    "email": "info@elmundodelpanadero.com.ar",
+    "foundingDate": "1985",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "[DIRECCIÓN]",
+      "addressCountry": "AR"
+    },
+    "openingHours": "[HORARIOS]"
+  }
+  </script>
+
 </body>
 </html>
