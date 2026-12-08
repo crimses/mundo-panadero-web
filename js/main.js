@@ -9,6 +9,7 @@
 
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const isMobileViewport = window.matchMedia('(max-width: 640px)').matches;
+  const isIntroHiddenViewport = window.matchMedia('(max-width: 1024px)').matches;
   const hasGsap = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
 
   if (hasGsap) {
@@ -95,7 +96,7 @@
 
   /* ---------- intro: banner de fotogramas con scroll-scrub (canvas) ---------- */
   const intro = document.querySelector('[data-intro]');
-  if (intro && isMobileViewport) {
+  if (intro && isIntroHiddenViewport) {
     intro.remove();
   } else if (intro) {
     const canvas = intro.querySelector('[data-intro-canvas]');
